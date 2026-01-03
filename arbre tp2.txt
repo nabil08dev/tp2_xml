@@ -1,0 +1,19 @@
+-relve
+|_@RIB
+|
+|->dateReleve
+|->solde
+|->operations
+	|_@dateDebut
+	|
+	|_@dateFin
+	|
+	|->operation
+		|
+		|_@type
+		|
+		|_@date
+		|
+		|_@montant
+		|
+		|_@description

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!ELEMENT releve (dateRelve,solde,operations+) >
+<!ATTLIST releve RIB CDATA #REQUIRED>
+<!ELEMENT dateRelve (#PCDATA) >
+<!ELEMENT solde (#PCDATA) >
+<!ELEMENT operations (operation+) >
+<!ATTLIST operations
+             dateDebut CDATA #REQUIRED
+            dateFin CDATA #REQUIRED>
+<!ELEMENT operation EMPTY  >
+<!ATTLIST  operation
+        type CDATA #REQUIRED
+        date CDATA #REQUIRED
+        montant CDATA #REQUIRED
+        desciption CDATA #REQUIRED>

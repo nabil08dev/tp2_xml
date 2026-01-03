@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified"> 
+    <xs:element name="releve">
+        <xs:complexType> 
+            <xs:sequence>
+                <xs:element name="dateRelve" type="xs:date"/>
+                <xs:element name="solde" type="xs:decimal"/>
+                <xs:element name="operations">
+                    <xs:complexType >
+                        <xs:sequence>
+                            <xs:element name="operation" maxOccurs="unbounded">
+                                <xs:complexType> <xs:attribute name="type" type="xs:string" use="required"/>
+                                    <xs:attribute name="date" type="xs:string" use="required"/>
+                                    <xs:attribute name="montant" type="xs:string" use="required"/>
+                                    <xs:attribute name="desciption" type="xs:string" use="required"/>
+                                </xs:complexType> </xs:element> </xs:sequence> <xs:attribute name="dateDebut">
+                                </xs:attribute> <xs:attribute name="dateFin">
+                                    
+                                </xs:attribute>
+                    </xs:complexType>
+                </xs:element>
+        </xs:sequence>
+            <xs:attribute name="RIB">
+                
+            </xs:attribute>
+        
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
